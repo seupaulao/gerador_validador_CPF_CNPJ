@@ -1,0 +1,7 @@
+{
+  "name": "GeradorValidadorCPFCNPJ",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}
